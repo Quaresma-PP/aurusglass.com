@@ -34,6 +34,7 @@ strong,b{font-weight:800}
 
 .media{margin:22px 0;border-radius:18px;overflow:hidden;background:var(--ice2);border:1px solid var(--line)}
 .media video,.media img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#ECE6DA}
+.media img{height:auto}
 .media img[height="1000"]{aspect-ratio:4/5}
 .media--wide video{aspect-ratio:4/3}
 .media figcaption{font-size:15px;color:var(--muted);padding:10px 14px;line-height:1.45}
@@ -80,7 +81,8 @@ td.hl{background:#F8F1E1}
 .preco__big b{color:var(--ok)}
 
 .estoque{border:2px solid #F3C2C2;background:#FFF5F5;border-radius:16px;padding:16px 18px;margin:18px 0 26px}
-.estoque__t{font-size:18px;font-weight:700;color:#8E1F1F;display:flex;align-items:center;gap:10px}
+.estoque__t{font-size:18px;font-weight:700;color:#8E1F1F}
+.estoque__t .pulse{margin-right:8px;vertical-align:1px}
 .estoque__bar{height:12px;background:#F7D6D6;border-radius:99px;overflow:hidden;margin:12px 0 10px}
 .estoque__bar span{display:block;height:100%;background:linear-gradient(90deg,#FF5A5A,#D93A3A);border-radius:99px}
 .estoque p{font-size:16px;margin:0;color:#6B2A2A}

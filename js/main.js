@@ -6,9 +6,9 @@
 
   // Checkout por kit (links de produto da CartPanda). Kit sem link fica escondido.
   var CHECKOUT = {
-    "1": "/checkout/214515105:1",
-    "2": "",
-    "3": ""
+    "1": "/checkout/215054811:1",
+    "2": "/checkout/215054812:1",
+    "3": "/checkout/215054813:1"
   };
   var btn = document.getElementById("btn-comprar");
   document.querySelectorAll(".kit").forEach(function (k) {

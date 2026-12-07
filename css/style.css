@@ -99,7 +99,10 @@ td.hl{background:#F8F1E1}
 .oferta__sub{text-align:center;color:var(--muted);font-weight:700;margin-bottom:14px}
 .kit{position:relative;display:flex;gap:12px;align-items:flex-start;border:2px solid var(--line);border-radius:16px;padding:16px 16px;margin-bottom:14px;cursor:pointer;transition:border-color .15s,background .15s}
 .kit input{width:22px;height:22px;margin-top:4px;accent-color:var(--navy);flex:none}
-.kit__body{flex:1}
+.kit__body{flex:1;min-width:0}
+.kit__mid{display:flex;gap:10px;align-items:center;margin-top:6px}
+.kit__mid .kit__uso{margin-top:0}
+.kit__img{width:64px;height:64px;object-fit:cover;border-radius:10px;flex:none;border:1px solid var(--line);background:#fff}
 .kit__row{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
 .kit__nome{font-size:20px;font-weight:800;color:var(--navy)}
 .kit__preco{font-size:24px;font-weight:800;color:var(--navy)}
@@ -169,6 +172,7 @@ td.hl{background:#F8F1E1}
 .topbar{font-size:min(15px,3.75vw)}
 @media (max-width:420px){
   .kit{padding:14px 12px;gap:10px}
+  .kit__img{width:52px;height:52px}
   .kit__nome{font-size:17.5px}
   .kit__preco{font-size:21px}
 }

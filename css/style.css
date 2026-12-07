@@ -163,9 +163,18 @@ td.hl{background:#F8F1E1}
   .proscons{grid-template-columns:1fr 1fr}
   .media:not(.sm){max-width:520px;margin-left:auto;margin-right:auto}
 }
+.kit__row:first-child{flex-wrap:nowrap}
+.kit__preco{white-space:nowrap}
+.kit__det{flex-direction:column;gap:2px}
+.topbar{font-size:min(15px,3.75vw)}
+@media (max-width:420px){
+  .kit{padding:14px 12px;gap:10px}
+  .kit__nome{font-size:17.5px}
+  .kit__preco{font-size:21px}
+}
 @media (max-width:360px){
   body{font-size:18px}
   h1{font-size:27px}
-  .kit__preco{font-size:21px}
+  .kit__preco{font-size:20px}
   .btn--buy{font-size:19px}
 }

@@ -79,6 +79,7 @@ td.hl{background:#F8F1E1}
 .preco p{margin-bottom:8px}
 .preco__big{font-size:26px;color:var(--navy)}
 .preco__big b{color:var(--ok)}
+.preco__parc{font-weight:800;color:var(--navy)}
 
 .estoque{border:2px solid #F3C2C2;background:#FFF5F5;border-radius:16px;padding:16px 18px;margin:18px 0 26px}
 .estoque__t{font-size:18px;font-weight:700;color:#8E1F1F}
@@ -103,7 +104,7 @@ td.hl{background:#F8F1E1}
 .kit__nome{font-size:20px;font-weight:800;color:var(--navy)}
 .kit__preco{font-size:24px;font-weight:800;color:var(--navy)}
 .kit__det{font-size:15px;color:var(--muted);margin-top:4px}
-.kit__cada{font-size:15px;font-weight:800;color:var(--ok)}
+.kit__parc{font-size:15px;font-weight:800;color:var(--ok);white-space:nowrap}
 .kit--best,.kit--top{margin-top:22px}
 .kit__uso{font-size:15.5px;font-weight:700;color:var(--blue-d);margin-top:2px;line-height:1.4}
 .kit__badge--alt{background:var(--navy)}
@@ -113,7 +114,7 @@ td.hl{background:#F8F1E1}
 .kit[hidden]{display:none}
 
 .btn{display:block;text-align:center;text-decoration:none;border-radius:16px;font-weight:800}
-.btn--buy{background:linear-gradient(180deg,#21B26B,#14915A);color:#fff;font-size:21px;padding:16px 14px;box-shadow:0 5px 0 #0D6E43,0 10px 22px rgba(20,145,90,.25);line-height:1.25}
+.btn--buy{background:linear-gradient(180deg,#21B26B,#14915A);color:#fff;font-size:22px;white-space:nowrap;padding:16px 14px;box-shadow:0 5px 0 #0D6E43,0 10px 22px rgba(20,145,90,.25);line-height:1.25}
 .btn--buy small{display:block;font-size:14.5px;font-weight:600;opacity:.95;margin-top:4px}
 .btn--buy:active{transform:translateY(2px);box-shadow:0 3px 0 #0D6E43}
 .selos{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 16px;font-size:14.5px;font-weight:700;color:var(--muted);margin:20px 0 8px}
